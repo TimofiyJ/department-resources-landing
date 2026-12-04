@@ -141,9 +141,6 @@
       filter: drop-shadow(0 6px 18px rgba(108, 99, 255, 0.25));
     }
     .foot-brand .brand-logo { height: 64px; }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
-    .brand-text b { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; text-transform: uppercase; }
-    .brand-text small { font-size: 11px; color: var(--text-muted); font-weight: 500; letter-spacing: 0.04em; }
 
     .nav-links {
       display: flex;
@@ -311,38 +308,6 @@
     }
 
     /* ---------- Marquee ---------- */
-    .marquee-wrap { padding: 40px 0 80px; }
-    .marquee-label {
-      text-align: center;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.4em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      margin-bottom: 40px;
-    }
-    .marquee {
-      overflow: hidden;
-      -webkit-mask-image: linear-gradient(to right, transparent, #000 15%, #000 85%, transparent);
-      mask-image: linear-gradient(to right, transparent, #000 15%, #000 85%, transparent);
-    }
-    .marquee-track {
-      display: flex;
-      gap: 72px;
-      width: max-content;
-      padding-right: 72px;
-      animation: marquee 30s linear infinite;
-    }
-    .marquee-track span {
-      font-size: 1.6rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: var(--text-secondary);
-      white-space: nowrap;
-      transition: color 0.3s;
-    }
-    .marquee-track span:hover { color: var(--text-primary); }
-    @keyframes marquee { to { transform: translateX(-50%); } }
 
     /* ---------- Sections ---------- */
     section { position: relative; padding: 120px 0; }
@@ -654,10 +619,6 @@
     <div class="container nav-inner">
       <a class="brand" href="#">
         <img class="brand-logo" src="ai-logo.svg" alt="Логотип кафедри СШІ" width="78" height="84" />
-        <span class="brand-text">
-          <b>Кафедра СШІ</b>
-          <small>Ресурси для студентів</small>
-        </span>
       </a>
       <ul class="nav-links">
         <li><a class="active" href="#">Головна</a></li>
@@ -806,17 +767,6 @@
       </div>
     </div>
 
-    <!-- Platforms marquee -->
-    <div class="marquee-wrap" aria-hidden="true">
-      <div class="marquee-label">Платформи та інструменти</div>
-      <div class="marquee">
-        <div class="marquee-track">
-          <span>Vast.ai</span><span>Hugging Face</span><span>OpenRouter</span><span>NVIDIA</span><span>PyTorch</span><span>Discord</span><span>WhatsApp</span>
-          <span>Vast.ai</span><span>Hugging Face</span><span>OpenRouter</span><span>NVIDIA</span><span>PyTorch</span><span>Discord</span><span>WhatsApp</span>
-        </div>
-      </div>
-    </div>
-
     <!-- How to access -->
     <div id="how" class="section-panel">
       <div class="glow-sphere" style="bottom:-200px; left:-200px; opacity:.15;"></div>
@@ -885,7 +835,6 @@
         <div class="foot-brand">
           <a class="brand" href="#">
             <img class="brand-logo" src="ai-logo.svg" alt="Логотип кафедри СШІ" width="78" height="84" />
-            <span class="brand-text"><b>Кафедра СШІ</b><small>Системи штучного інтелекту</small></span>
           </a>
           <p>Спільні ресурси кафедри для навчання, досліджень і проєктів у сфері штучного інтелекту.</p>
         </div>
