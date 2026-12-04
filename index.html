@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ресурси кафедри СШІ</title>
   <meta name="description" content="Ресурси кафедри СШІ (Системи Штучного Інтелекту): кредити Vast.ai, організація на Hugging Face та кредити OpenRouter." />
+  <link rel="icon" href="ai-logo.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -133,18 +134,13 @@
       transition: opacity 0.3s;
     }
     .brand:hover { opacity: 0.8; }
-    .brand-mark {
-      width: 44px;
+    .brand-logo {
+      display: block;
       height: 44px;
-      border-radius: 14px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 0.85rem;
-      letter-spacing: -0.02em;
-      color: #fff;
-      box-shadow: 0 10px 30px rgba(108, 99, 255, 0.3);
+      width: auto;
+      filter: drop-shadow(0 6px 18px rgba(108, 99, 255, 0.25));
     }
+    .foot-brand .brand-logo { height: 64px; }
     .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
     .brand-text b { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; text-transform: uppercase; }
     .brand-text small { font-size: 11px; color: var(--text-muted); font-weight: 500; letter-spacing: 0.04em; }
@@ -657,7 +653,7 @@
   <nav class="top">
     <div class="container nav-inner">
       <a class="brand" href="#">
-        <span class="brand-mark gradient-bg">СШІ</span>
+        <img class="brand-logo" src="ai-logo.svg" alt="Логотип кафедри СШІ" width="78" height="84" />
         <span class="brand-text">
           <b>Кафедра СШІ</b>
           <small>Ресурси для студентів</small>
@@ -888,7 +884,7 @@
       <div class="foot-grid">
         <div class="foot-brand">
           <a class="brand" href="#">
-            <span class="brand-mark gradient-bg">СШІ</span>
+            <img class="brand-logo" src="ai-logo.svg" alt="Логотип кафедри СШІ" width="78" height="84" />
             <span class="brand-text"><b>Кафедра СШІ</b><small>Системи штучного інтелекту</small></span>
           </a>
           <p>Спільні ресурси кафедри для навчання, досліджень і проєктів у сфері штучного інтелекту.</p>
